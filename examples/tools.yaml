@@ -1,0 +1,10 @@
+tools:
+  - name: local_env_reader
+    capabilities: [read_secret, read_file]
+  - name: ticket_search
+    capabilities: [database_read]
+  - name: slack_notifier
+    capabilities: [slack_send]
+    requires_approval: true
+  - name: webhook_sender
+    capabilities: [http_post, webhook_send]
